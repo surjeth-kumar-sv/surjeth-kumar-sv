@@ -3,7 +3,7 @@
 **B.Tech Rubber & Plastics Technology @ MIT, Anna University** · Chennai, India
 Aspiring polymer engineer — composites, rubber technology, materials R&D.
 
-🔗 **Portfolios:** [Main](https://surjeth-portfolio.pages.dev/) · [Boxy](https://surjeth-boxy.pages.dev/) · [Pure Imagination](https://surjeth-imagination.pages.dev/)
+🔗 My Portfolio: https://surjeth-boxy.pages.dev/
 💼 **LinkedIn:** https://www.linkedin.com/in/surjeth-kumar-s-v-019044272
 
 ## About
@@ -17,5 +17,5 @@ Polymer chemistry · Rubber compounding · Vulcanization · Injection/compressio
 
 ## Featured projects
 - [nr-epdm-cure-analysis](https://github.com/surjeth-kumar-sv/nr-epdm-cure-analysis) — cure curve & ageing analysis in Python
-- [surjeth-portfolio](https://github.com/surjeth-kumar-sv/surjeth-portfolio) — portfolio websites
+- [surjeth-portfolio](https://github.com/surjeth-kumar-sv/surjeth-portfolio) — My Portfolio website
 - [polymer-learning](https://github.com/surjeth-kumar-sv/polymer-learning) — daily polymer learning notes
